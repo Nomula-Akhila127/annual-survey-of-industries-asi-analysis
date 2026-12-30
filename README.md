@@ -1,12 +1,12 @@
-Annual Survey of Industries (ASI) – Industrial Data Analysis & Power BI Dashboard
+**Annual Survey of Industries (ASI) – Industrial Data Analysis & Power BI Dashboard**
 
-Project Overview
+**Project Overview**
 
 This project focuses on analyzing Annual Survey of Industries (ASI) data published by the Ministry of Statistics and Programme Implementation (MoSPI), Government of India.
 
 The objective was to explore industrial trends across selected Indian states and multiple years using data analysis and an interactive Power BI dashboard.
 
-Tools & Technologies
+**Tools & Technologies**
 
 Python – Web scraping and data collection
 
@@ -18,7 +18,7 @@ Power BI – Dashboard development
 
 Power Query – Data cleaning and transformation
 
-Dashboard Highlights
+**Dashboard Highlights**
 
 Total factory count
 
